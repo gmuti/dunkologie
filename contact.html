@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Dunkologie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <header role="banner">
+        <div class="container header-inner">
+            <a href="index.html" class="site-title">Dunkologie 🏀</a>
+            <nav role="navigation" aria-label="Menu principal">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="categories.html">Catégories</a></li>
+                    <li><a href="articles.html">Articles</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <div class="container">
+            <nav aria-label="Fil d'Ariane" class="breadcrumbs">
+                <ol>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><span aria-current="page">Contact</span></li>
+                </ol>
+            </nav>
+
+            <h1>Faites une passe décisive !</h1>
+            <p>Une question, une suggestion ou envie de débattre sur le GOAT ? Envoyez-nous un message.</p>
+
+            <!-- Error Summary Container -->
+            <div id="error-summary" class="error-message" role="alert" tabindex="-1">
+                <h2>Faute technique !</h2>
+                <p id="error-message-text">Oups, le ballon est sorti du terrain, message non envoyé.</p>
+            </div>
+
+            <form id="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Nom de joueur (requis)</label>
+                    <input type="text" id="name" name="name" required aria-required="true"
+                        placeholder="Ex: Michael Jordan">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email (requis)</label>
+                    <input type="email" id="email" name="email" required aria-required="true"
+                        placeholder="Ex: mj23@bulls.com">
+                    <span id="email-error" class="field-error">Veuillez entrer une adresse email valide.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Sujet du match</label>
+                    <input type="text" id="subject" name="subject">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Votre message (requis)</label>
+                    <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                </div>
+
+                <button type="submit">Shooter le message</button>
+            </form>
+        </div>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <h2 class="match">Suivez le match</h2>
+            <p>Retrouvez-nous sur les réseaux sociaux :</p>
+            <p>
+                <a href="#">Instagram</a> |
+                <a href="#">Twitter</a> |
+                <a href="#">YouTube</a>
+            </p>
+            <p>&copy; 2023 Dunkologie. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toutes les Catégories - Dunkologie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <header role="banner">
+        <div class="container header-inner">
+            <a href="index.html" class="site-title">Dunkologie 🏀</a>
+            <nav role="navigation" aria-label="Menu principal">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="categories.html" aria-current="page">Catégories</a></li>
+                    <li><a href="articles.html">Articles</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <div class="container">
+            <nav aria-label="Fil d'Ariane" class="breadcrumbs">
+                <ol>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><span aria-current="page">Catégories</span></li>
+                </ol>
+            </nav>
+
+            <h1>Toutes les Catégories</h1>
+            <p>Explorez nos différentes catégories pour trouver les articles qui vous intéressent.</p>
+
+            <div id="categories-list" class="card-grid">
+                <!-- Categories will be loaded by JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <h2 class="match">Suivez le match</h2>
+            <p>Retrouvez-nous sur les réseaux sociaux :</p>
+            <p>
+                <a href="#">Instagram</a> |
+                <a href="#">Twitter</a> |
+                <a href="#">YouTube</a>
+            </p>
+            <p>&copy; 2023 Dunkologie. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
